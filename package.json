@@ -21,6 +21,7 @@
     "axios": "^1.21.1",
     "undici": "*",
     "form-data": "^4.0.1",
+    "werift": "^0.29.3",
     "ws": "^8.23.0"
   },
   "bundleDependencies": [
