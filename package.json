@@ -1,0 +1,28 @@
+{
+  "name": "ig-socket",
+  "version": "0.5.0",
+  "description": "Made by darling, don't change the author. v0.5: anti-ban — conexión sesión-primero (cookies del navegador), guard de login por contraseña (cooldown + máx/día, sin reintentos)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src",
+    "README.md",
+    "README.es.md",
+    "banner.svg",
+    "packages"
+  ],
+  "scripts": {
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "form-data": "^4.0.1",
+    "ws": "^8.23.0"
+  },
+  "bundleDependencies": [
+    "ig-proto"
+  ]
+}
